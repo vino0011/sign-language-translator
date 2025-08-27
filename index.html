@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Language Translator</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Import TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <!-- Import MediaPipe Holistic -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/holistic/holistic.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js"></script>
+</head>
+<body>
+    <h1>Sign Language to Text Translator</h1>
+    
+    <div class="container">
+        <!-- Video and Canvas for MediaPipe -->
+        <div class="camera-view">
+            <video id="webcam" autoplay playsinline></video>
+            <canvas id="output-canvas"></canvas>
+        </div>
+        
+        <!-- Controls -->
+        <button id="startButton">Start Translation</button>
+        <button id="stopButton" disabled>Stop</button>
+        
+        <!-- Results -->
+        <div id="results">
+            <h2>Translation:</h2>
+            <p id="translated-text">...</p>
+            <button id="speakButton">🔊 Speak</button>
+        </div>
+    </div>
+
+    <!-- Link to our own JavaScript code -->
+    <script src="js/main.js"></script>
+</body>
+</html>
